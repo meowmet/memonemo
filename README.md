@@ -22,5 +22,5 @@ No external image APIs. No backend rendering costs. Just pure, serverless contex
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/YOUR_GITHUB_USERNAME/memonemo.git](https://github.com/YOUR_GITHUB_USERNAME/memonemo.git)
+   git clone https://github.com/meowmet/memonemo.git
    cd memonemo/frontend
